@@ -1,0 +1,6 @@
+[Lun 13-01-2020 18:04:01] [Client : ::1] [URI : /biblioteca/recuperar-contrasena/] [error] 'The e-mail could not be sent. Possible reason: mail() function may have disabled by your host.' [Function : pieResetFormOutput] [Line : 207] [File : C:\xampp\htdocs\biblioteca\wp-content\plugins\pie-register\forgot_password.php]
+
+[Mié 18-03-2020 16:35:26] [Client : ::1] [URI : /biblioteca/registro/] [error] 'The e-mail could not be sent. Possible reason: mail() function may have disabled by your host.' [Function : send_admin_notifications] [Line : 3544] [File : C:\xampp\htdocs\biblioteca\wp-content\plugins\pie-register\pie-register.php]
+
+[Mié 18-03-2020 16:35:28] [Client : ::1] [URI : /biblioteca/registro/] [error] 'The e-mail could not be sent. Possible reason: mail() function may have disabled by your host.' [Function : pie_save_registration] [Line : 3410] [File : C:\xampp\htdocs\biblioteca\wp-content\plugins\pie-register\pie-register.php]
+
